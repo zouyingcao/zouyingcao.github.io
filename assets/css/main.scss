@@ -121,7 +121,7 @@ h1:before, .anchor:before {
     max-width: 185px;
     height: auto !important; /* 按原图 3:4 完整显示，不裁剪 */
     border-radius: 12px !important;
-    padding-top: 10px; /* 头像和名字之间多留一点空白，想更宽改 14px，想更紧改 6px */
+    padding-top: 12px; /* 头像和名字之间多留一点空白，想更宽改 14px，想更紧改 6px */
   }
 }
 
