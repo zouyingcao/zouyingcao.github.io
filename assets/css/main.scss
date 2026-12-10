@@ -107,3 +107,95 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+/* Custom Timeline for Experience & Education */
+.exp-timeline {
+  position: relative;
+  margin: 1.2rem 0 1.8rem;
+  padding-left: 26px;
+  box-sizing: border-box;
+}
+.exp-timeline::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 7px;
+  bottom: 7px;
+  width: 1.5px;
+  background: #d8dee6;
+}
+.exp-item {
+  position: relative;
+  margin-bottom: 1.55rem;
+}
+.exp-item:last-child {
+  margin-bottom: 0;
+}
+.exp-item::before {
+  content: "";
+  position: absolute;
+  left: -23px;
+  top: 7px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #224b8d;
+  box-shadow: 0 0 0 4px #ffffff;
+}
+.exp-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-bottom: 3px;
+}
+.exp-date {
+  min-width: 138px;
+  font-size: 0.9rem;
+  font-style: italic;
+  font-variant-numeric: tabular-nums;
+  color: #64748b;
+  white-space: nowrap;
+}
+.exp-org {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+.exp-timeline img.exp-logo {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  object-fit: contain;
+  vertical-align: middle;
+  border: none;
+  box-shadow: none;
+}
+.exp-role {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #64748b;
+  margin: 0 0 6px 0;
+}
+.exp-role:last-child {
+  margin-bottom: 0;
+}
+.exp-desc {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: #374151;
+}
+.exp-timeline img.exp-badge {
+  display: inline-block;
+  height: 18px;
+  width: auto;
+  margin: 0 2px;
+  vertical-align: -3px;
+  border: none;
+  box-shadow: none;
+}
