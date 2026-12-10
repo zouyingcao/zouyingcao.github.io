@@ -108,6 +108,32 @@ h1:before, .anchor:before {
     font-size: .8em;
 }
 
+/* Custom Sidebar Avatar: Rounded Portrait Card */
+.author__avatar img {
+  padding: 0 !important;
+  border: none !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+@media (min-width: 925px) {
+  .author__avatar img {
+    width: 185px;           /* 去掉原模板 5px 边框后刚好占满侧栏宽度，约 185×247px */
+    max-width: 185px;
+    height: auto !important; /* 按原图 3:4 完整显示，不裁剪 */
+    border-radius: 12px !important;
+  }
+}
+
+@media (max-width: 924px) {
+  .author__avatar img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    object-position: 68% 56%; /* 手机端小图自动聚焦到人物，避免缩得看不清人 */
+    border-radius: 8px !important;
+  }
+}
+
 /* Custom Timeline for Experience & Education */
 .exp-timeline {
   position: relative;
