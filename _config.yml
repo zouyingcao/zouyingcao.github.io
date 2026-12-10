@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Zouying Cao (曹邹颖)"
-description              : "AI researcher<br>My wish is: efforts can be in proportion to gains!"
+description              : "My wish is: efforts can be in proportion to gains!"
 repository               : "zouyingcao/zouyingcao.github.io"
 google_scholar_stats_use_cdn : false
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Zouying Cao    曹邹颖"
   avatar           : "images/czy.jpg"
-  bio              : "Shanghai Jiao Tong University"
+  bio              : "Algorithm Engineer @Ling"
   location         : "Shanghai, China"
   employer         :
   pubmed           : 
