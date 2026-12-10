@@ -1,4 +1,4 @@
-# <font color="Pink">❀</font> Biography
+# <font color="Pink">✨</font> Biography
 
 Hi! 👋 I am Zouying Cao and my name in Chinese is 曹邹颖. I'm currently an Algorithm Engineer at [Ant Ling](https://www.ant-ling.com/en/), focusing on on-policy distillation techniques for post-training consolidation. I received my M.S. degree from [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), [School of Computer Science](https://cs.sjtu.edu.cn/), under the supervision of [Prof. Hai Zhao](https://bcmi.sjtu.edu.cn/home/zhaohai/). 
 
