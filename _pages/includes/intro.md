@@ -4,7 +4,7 @@ Hi! 👋 I am Zouying Cao and my name in Chinese is 曹邹颖. I'm currently an 
 
 Now, I work on investigating post-train techniques of foundation models:
 - **Multi-teacher on-policy distillation (MOPD)** for same-scale model consolidation.
-- **Cross-scale on-policy distillation (OPD)** for large-to-small capability transfer.
+- **Cross-scale on-policy distillation** for large-to-small capability transfer.
 - **Mixed-domain RL** for joint capability integration across diverse tasks.
 
 <details class="old-me"><summary><span class="i18n-en">My past</span><span class="i18n-zh"></span></summary>
