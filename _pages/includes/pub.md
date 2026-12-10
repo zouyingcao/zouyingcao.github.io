@@ -1,14 +1,25 @@
 # 🔥 News
-- *2026.04*: &nbsp;🎉 Four papers (1-first, 3-contribute) are accepted by **ACL 2026**. Congratulations to [ReMe](https://github.com/agentscope-ai/ReMe)!
-- *2025.11*: &nbsp;💪 My very first research work from my master's studies, [AutoHall](https://arxiv.org/abs/2310.00259), has finally been accepted by **TASLP** after a long and challenging review process🐢!
-- *2025.05*: &nbsp;🎉 Two papers (1-first, 1-contribute) are accepted by **ACL 2025**.
-- *2024.12*: &nbsp;🥳 [SCANS](https://arxiv.org/abs/2408.11491) is accepted by **AAAI 2025** as **Oral** presentation.
-- *2024.09*: &nbsp;🎉 Two papers (1-first, 1-contribute) are accepted by **EMNLP 2024**.
+- *2026.11*: &nbsp; We introduce [Ling-3.2-flash](https://x.com/AntLingAGI/status/2118428246664761379?s=20), a **560B** (25B active) native multimodal MoE model with 1M context (with *flash* now referring to the 560B tier, while the earlier 124B tier was renamed to *Air*).
+- *2026.11*: &nbsp; [Plan-over-Graph](https://openreview.net/pdf?id=Py0XlWgxrO) is accepted to **EACL 2027**.
+- *2026.09*: &nbsp; We open-source [Ling-3.0-flash-VL](https://huggingface.co/inclusionAI/Ling-3.0-flash-VL), a **124B** (5.5B active) multimodal MoE model.
+- *2026.08*: &nbsp; One paper analyzing [the efficiency-safety trade-off](https://aclanthology.org/2026.emnlp-main.2176/) in LRMs is accepted to **EMNLP 2026**.
+- *2026.08*: &nbsp; We open-source [Ling-3.0-Tiny](https://huggingface.co/inclusionAI/Ling-3.0-tiny), a lightweight MoE model (**7.9B** total / 1.3B active)  — glad to be a core contributor!
+- *2026.05*: &nbsp; I join [Ant Ling](https://www.ant-ling.com/en/) as an Algorithm Engineer.
+- *2026.04*: &nbsp; Four papers ([ReMe](https://aclanthology.org/2026.findings-acl.829/), [Interlat](https://aclanthology.org/2026.acl-long.1248/), [ParaCook](https://aclanthology.org/2026.findings-acl.1378/), [TGPO](https://aclanthology.org/2026.findings-acl.1534/)) are accepted to **ACL 2026**. We welcome feedback and contributions to our open-source project [ReMe](https://github.com/agentscope-ai/ReMe) <img src="https://img.shields.io/github/stars/agentscope-ai/ReMe" alt="STAR" />, a memory management kit for AI agents!
+
+<details class="old-news"><summary><span class="i18n-en"></span><span class="i18n-zh">Earlier stories</span></summary>
+<ul>
+  <li><em>2025.11</em>: &nbsp; My very first research work from my master’s studies, <a href="https://arxiv.org/abs/2310.00259">AutoHall</a>, has finally been accepted to <strong>TASLP</strong> after a long and challenging review process!</li>
+  <li><em>2025.05</em>: &nbsp; Two papers (<a href="https://aclanthology.org/2025.findings-acl.774/">PGPO</a>, <a href="https://aclanthology.org/2025.acl-long.1095/">LESA</a>) are accepted to <strong>ACL 2025</strong>.</li>
+  <li><em>2024.12</em>: &nbsp; <a href="https://arxiv.org/abs/2408.11491/">SCANS</a> is accepted to <strong>AAAI 2025</strong> as <strong>Oral</strong> presentation.</li>
+  <li><em>2024.09</em>: &nbsp; Two model compression papers (<a href="https://aclanthology.org/2024.findings-emnlp.144/">DirectShare</a>, <a href="https://aclanthology.org/2024.findings-emnlp.372/">LaCo</a>) are accepted to <strong>EMNLP 2024</strong>.</li>
+</ul>
+
+</details>
 
 # 📃 Publications
 A full publication list is available on my [google scholar](https://scholar.google.com/citations?user=IIA4hMEAAAAJ&hl=zh-CN) page.
-
-(* denotes equal contribution)
+## Selected
 <div class='paper-box-text' markdown="1">
 - [Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution](https://arxiv.org/abs/2512.10696) \\
   **Zouying Cao**, Jiaji Deng, Li Yu, Weikang Zhou, Zhaoyang Liu, Bolin Ding, Hai Zhao.\\
@@ -30,7 +41,7 @@ A full publication list is available on my [google scholar](https://scholar.goog
 <!-- <div class='paper-box-text' markdown="1">
 - [Plan-over-Graph: Towards Parallelable LLM Agent Schedule](https://arxiv.org/abs/2502.14563) \\
   Shiqi Zhang\*, Xinbei Ma\*, **Zouying Cao**, Zhuosheng Zhang, Hai Zhao. \\
- **[Preprint, 2025]** | <a href="https://arxiv.org/pdf/2502.14563" target="_blank"><img src='https://img.shields.io/badge/PDF-181717?style=flat&logo=arXiv&logoColor=red' alt='PDF'></a> | <a href="https://github.com/zsq259/Plan-over-Graph" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="Code" /></a> 
+ **[EACL-Findings, 2027]** | <a href="https://arxiv.org/pdf/2502.14563" target="_blank"><img src='https://img.shields.io/badge/PDF-181717?style=flat&logo=arXiv&logoColor=red' alt='PDF'></a> | <a href="https://github.com/zsq259/Plan-over-Graph" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="Code" /></a> 
 </div> -->
 
 <div class='paper-box-text' markdown="1">
@@ -49,7 +60,6 @@ A full publication list is available on my [google scholar](https://scholar.goog
 - [Head-wise Shareable Attention for Large Language Models](https://arxiv.org/abs/2402.11819) \\
   **Zouying Cao**, Yifei Yang, Hai Zhao. \\
   **[EMNLP-Findings, 2024]** | <a href="https://arxiv.org/pdf/2402.11819" target="_blank"><img src='https://img.shields.io/badge/PDF-181717?style=flat&logo=arXiv&logoColor=red' alt='PDF'></a> | <a href="https://github.com/zouyingcao/DirectShare" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="Code" /></a> | <a href="https://zouyingcao.github.io/_pages/files/EMNLP 2024.pptx" target="_blank"><img src='https://img.shields.io/badge/Slides-181717?style=flat&logo=Slides&logoColor=white' alt='Slides'></a> | <a href="https://zouyingcao.github.io/_pages/files/DirectShare-poster.pdf" target="_blank"><img src='https://img.shields.io/badge/Poster-181717?style=flat&logo=airplayvideo&logoColor=white' alt='Poster'></a>
-
 </div>
 
 <div class='paper-box-text' markdown="1">
