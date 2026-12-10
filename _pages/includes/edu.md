@@ -1,4 +1,10 @@
-# 💻 Internships
+# 💻 Experience
+- *2026.05 - Present*, Ant Ling, Algorithm Engineer
+
+  **Topic**: Post-training, OPD, RL
+
+  **Contribution**: I work on post-training consolidation for the Ling-3.x series as a core contributor, with a focus on multi-teacher / cross-scale on-policy distillation (OPD) and mixed-domain RL.
+
 - *2025.06 - 2026.04*, Tongyi Laboratory, Summer Intern
   
   **Topic**: LLM Agent + Memory + RL
