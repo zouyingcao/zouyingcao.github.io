@@ -32,8 +32,8 @@ A full publication list is available on my [Google Scholar](https://scholar.goog
       <span class="pub-venue">ACL-Findings 2026</span>
       <a class="pub-btn" href="https://arxiv.org/pdf/2512.10696" target="_blank">PDF</a>
       <a class="pub-btn" href="https://github.com/agentscope-ai/ReMe" target="_blank">Code</a>
-      <a class="pub-btn" href="https://github.com/agentscope-ai/ReMe/tree/main/docs/library/paper_data/task" target="_blank">Data</a>
-      <a class="pub-btn" href="https://github.com/agentscope-ai/ReMe" target="_blank">Website</a>
+      <a class="pub-btn" href="https://github.com/zouyingcao/ReMe/tree/main/docs/library/paper_data/task" target="_blank">Data</a>
+      <a class="pub-btn" href="https://reme.agentscope.io/en/" target="_blank">Website</a>
     </div>
   </div>
   <div class="pub-item">
