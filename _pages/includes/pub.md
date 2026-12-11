@@ -17,7 +17,7 @@
 
 </details>
 
-# 📃 Publications
+# 📘 Publications
 A full publication list is available on my [google scholar](https://scholar.google.com/citations?user=IIA4hMEAAAAJ&hl=zh-CN) page.
 ## Selected
 <div class='paper-box-text' markdown="1">
