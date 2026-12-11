@@ -106,8 +106,8 @@ A full publication list is available on my [Google Scholar](https://scholar.goog
       <a class="pub-btn" href="https://arxiv.org/pdf/2410.18517" target="_blank">PDF</a>
       <a class="pub-btn" href="https://github.com/yangyifei729/KVSharer" target="_blank">Code</a>
     </div>
-  </div>
-  <div class="pub-item">
+  </div> -->
+  <!-- <div class="pub-item">
     <div class="pub-title"><a href="https://arxiv.org/abs/2502.14563" target="_blank">Plan-over-Graph: Towards Parallelable LLM Agent Schedule</a></div>
     <div class="pub-authors">Shiqi Zhang*, Xinbei Ma*, <strong>Zouying Cao</strong>, Zhuosheng Zhang, Hai Zhao.</div>
     <div class="pub-meta">
