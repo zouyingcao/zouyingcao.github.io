@@ -69,15 +69,11 @@
 - Reviewers: ACL, EMNLP, AAAI
 - Student Leadership &amp; Volunteering
 
-<details class="life-fold" markdown="0">
-  <summary>Some pictures</summary>
-  <div class="life-body">
-    <div class="life-grid">
-      <a class="life-card" href="images/reward.jpg" target="_blank"><img src="images/reward.jpg" alt="SJTU Student Honors" /><span>SJTU Recognition</span></a>
-      <a class="life-card" href="images/scholarship.jpg" target="_blank"><img src="images/scholarship.jpg" alt="Scholarship Defense" /><span>Scholarship Defense</span></a>
-      <a class="life-card" href="images/student_union.jpg" target="_blank"><img src="images/student_union.jpg" alt="Student Union" /><span>Student Union</span></a>
-      <a class="life-card" href="images/welcome_volunteer.jpeg" target="_blank"><img src="images/welcome_volunteer.jpeg" alt="Orientation Volunteer" /><span>Orientation Volunteer</span></a>
-      <a class="life-card" href="images/welcome_party.jpeg" target="_blank"><img src="images/welcome_party.jpeg" alt="Campus Gala" /><span>Campus Gala</span></a>
-    </div>
-  </div>
-</details>
+<div class="life-grid">
+  <a class="life-card" href="images/reward.jpg" target="_blank"><img src="images/reward.jpg" alt="SJTU Student Honors" /><span>SJTU Recognition</span></a>
+  <a class="life-card" href="images/scholarship.jpg" target="_blank"><img src="images/scholarship.jpg" alt="Scholarship Defense" /><span>Scholarship Defense</span></a>
+  <a class="life-card" href="images/student_union.jpg" target="_blank"><img src="images/student_union.jpg" alt="Student Union" /><span>Student Union</span></a>
+  <a class="life-card" href="images/welcome_volunteer.jpeg" target="_blank"><img src="images/welcome_volunteer.jpeg" alt="Orientation Volunteer" /><span>Orientation Volunteer</span></a>
+  <a class="life-card" href="images/welcome_party.jpeg" target="_blank"><img src="images/welcome_party.jpeg" alt="Campus Gala" /><span>Welcome Gala</span></a>
+</div>
+
