@@ -268,7 +268,7 @@ h1:before, .anchor:before {
   }
 }
 
-/* 修复下方 h1 标题的隐形锚点遮挡折叠按钮导致点不中的问题 */
+/* 修复下方 h1 标题的隐形锚点遮挡折叠文字导致点不中的问题 */
 h1:before,
 .anchor:before {
   pointer-events: none;
@@ -278,78 +278,30 @@ h1:before,
 details.old-me,
 details.old-news,
 details.more {
-  margin: 0.45rem 0 0.95rem;
+  margin: 0.45rem 0 0.9rem;
 }
 
-/* 列表下方的两个折叠按钮向右微缩，和上面的列表文字对齐、不往左突兀 */
+/* 列表下方的两个折叠项向右微缩，和上面列表文字对齐、不往左突兀 */
 details.old-news,
 details.more {
   margin-left: 1.25rem;
 }
 
-/* 折叠按钮外观：低调但一眼可见可点击的雾蓝灰小标签 */
+/* 保留默认小三角，仅用柔和雾蓝灰与黑色正文区分开 */
 details.old-me > summary,
 details.old-news > summary,
 details.more > summary {
   cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 2px 10px;
-  font-size: 0.86rem;
+  font-size: 0.92rem;
   font-weight: 500;
-  color: #4e6e94;            /* 柔和灰蓝字 */
-  background: #f6f8fb;       /* 极淡浅灰蓝底 */
-  border: 1px solid #e2e8f0; /* 细边框 */
-  border-radius: 6px;
-  list-style: none;
+  color: #4e6e94; /* 柔和雾蓝灰 */
   user-select: none;
-  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  transition: color 0.15s ease;
 }
 
-/* 隐藏 Safari/Chrome 默认的黑色小三角 */
-details.old-me > summary::-webkit-details-marker,
-details.old-news > summary::-webkit-details-marker,
-details.more > summary::-webkit-details-marker {
-  display: none;
-}
-
-/* 用简洁的 + / − 替代默认小三角 */
-details.old-me > summary::before,
-details.old-news > summary::before,
-details.more > summary::before {
-  content: "+";
-  font-size: 0.9rem;
-  font-weight: 600;
-  line-height: 1;
-}
-
-details.old-me[open] > summary::before,
-details.old-news[open] > summary::before,
-details.more[open] > summary::before {
-  content: "-";
-}
-
-/* 鼠标悬停时微微变深，提示可交互 */
+/* 鼠标悬停时略微变深，提示可点击 */
 details.old-me > summary:hover,
 details.old-news > summary:hover,
 details.more > summary:hover {
   color: #224b8d;
-  background: #edf2fa;
-  border-color: #cbd8eb;
-}
-
-/* 展开后的内容区左侧加一条极淡细竖线，呼应时间轴风格 */
-details.old-me[open],
-details.old-news[open],
-details.more[open] {
-  padding-bottom: 0.2rem;
-}
-
-details.old-me > *:not(summary),
-details.old-news > *:not(summary),
-details.more > *:not(summary) {
-  margin-top: 8px;
-  padding-left: 12px;
-  border-left: 2px solid #e6ebf2;
 }
