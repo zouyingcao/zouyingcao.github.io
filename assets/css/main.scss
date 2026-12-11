@@ -108,18 +108,19 @@ h1:before, .anchor:before {
     font-size: .8em;
 }
 
-/* 顶部导航栏美化（轻毛玻璃 + 主题蓝悬停）*/
+/* 顶部导航栏美化 */
 .masthead {
-  background: rgba(255, 255, 255, 0.9);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid #eaeef4;
+  background: #f8fafc !important;  /* 极淡雾白底，和纯白正文自然分层 */
+  border-bottom: 1px solid #e6ebf2;
+  box-shadow: 0 1px 6px rgba(15, 23, 42, 0.04);  /* 极轻投影，强化“浮动菜单栏”感 */
 }
+.masthead__inner-wrap,
 .greedy-nav {
-  background: transparent;
+  background: transparent !important;
 }
 .greedy-nav a {
-  color: #475569;
-  font-size: 0.92rem;
+  color: #3b5578;  /* 带一点柔和蓝灰调，一眼区别于纯黑正文 */
+  font-size: 0.9rem;
   font-weight: 500;
   transition: color 0.15s ease;
 }
@@ -127,12 +128,14 @@ h1:before, .anchor:before {
   color: #224b8d;
 }
 .greedy-nav .visible-links a:before {
-  background: #224b8d; /* 悬停时底部细线改成主题蓝 */
+  background: #224b8d;
 }
+/* 左上角站名：深黑加粗 + 右侧一条极淡竖线，和右边菜单项自然隔开 */
 .greedy-nav .visible-links li:first-child a {
   color: #1f2937;
   font-weight: 700;
-  letter-spacing: -0.01em;
+  padding-right: 18px;
+  border-right: 1px solid #d8dee6;
 }
 
 /* 自定义侧边个人照片: Rounded Portrait Card */
