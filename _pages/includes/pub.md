@@ -19,10 +19,8 @@
 
 </details>
 
-# 📘 Publications
+# 📘 Selected Publications
 A full publication list is available on my [Google Scholar](https://scholar.google.com/citations?user=IIA4hMEAAAAJ&hl=zh-CN) page.
-
-## Selected
 
 <div class="pub-list" markdown="0">
   <div class="pub-item">
