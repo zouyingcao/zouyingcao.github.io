@@ -161,9 +161,12 @@ h1:before, .anchor:before {
 }
 /* 缩小侧边栏邮箱字号并轻微收紧字距，保持单行对齐头像宽度 */
 .author__urls a[href^="mailto:"] {
-  font-size: 0.72rem;       /* 觉得太小可改 0.75rem，想再短一点改 0.7rem */
+  font-size: 0.75rem;       /* 觉得太小可改 0.80rem，想再短一点改 0.72rem */
   letter-spacing: -0.02em;  /* 略微收紧字母间距，视觉更紧凑 */
   white-space: nowrap;
+}
+.author__urls a[href^="mailto:"] i {
+  font-size: 0.95rem;       /* 信封图标保持和上面定位图标、下面 GitHub 图标一样大 */
 }
 
 /* Publications：淡蓝会议标签 + 白底细框轻量按钮 */
