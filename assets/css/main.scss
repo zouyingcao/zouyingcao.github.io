@@ -135,6 +135,42 @@ h1:before, .anchor:before {
   }
 }
 
+/* for Publications：淡蓝会议标签 + 白底细框轻量按钮 */
+.pub-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 5px;
+}
+.pub-venue {
+  display: inline-block;
+  padding: 1px 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #224b8d;
+  background: #eef3fa; /* 呼应 News 日期标签和全站主题蓝 */
+  border-radius: 4px;
+}
+.pub-btn {
+  display: inline-block;
+  padding: 1px 8px;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: #475569 !important;
+  background: #ffffff;
+  border: 1px solid #d8dee6;
+  border-radius: 4px;
+  text-decoration: none !important;
+  line-height: 1.5;
+  transition: all 0.15s ease;
+}
+.pub-btn:hover {
+  color: #224b8d !important;
+  background: #f4f7fb;
+  border-color: #b8cae4;
+}
+
 /* Custom Timeline for Experience & Education */
 .exp-timeline {
   position: relative;
