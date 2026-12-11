@@ -1,18 +1,18 @@
 # 🔥 News
-- *2026.11*: &nbsp; We introduce [Ling-3.2-flash](https://x.com/AntLingAGI/status/2118428246664761379?s=20), a **560B** (25B active) native multimodal MoE model with 1M context (with *flash* now referring to the 560B tier, while the earlier 124B tier was renamed to *Air*).
-- *2026.11*: &nbsp; [Plan-over-Graph](https://openreview.net/pdf?id=Py0XlWgxrO) is accepted to **EACL 2027**.
-- *2026.09*: &nbsp; We open-source [Ling-3.0-flash-VL](https://huggingface.co/inclusionAI/Ling-3.0-flash-VL), a **124B** (5.5B active) multimodal MoE model.
-- *2026.08*: &nbsp; One paper analyzing [the efficiency-safety trade-off](https://aclanthology.org/2026.emnlp-main.2176/) in LRMs is accepted to **EMNLP 2026**.
-- *2026.08*: &nbsp; We open-source [Ling-3.0-Tiny](https://huggingface.co/inclusionAI/Ling-3.0-tiny), a lightweight MoE model (**7.9B** total / 1.3B active)  — glad to be a core contributor!
-- *2026.05*: &nbsp; I join [Ant Ling](https://www.ant-ling.com/en/) as an Algorithm Engineer.
-- *2026.04*: &nbsp; Four papers ([ReMe](https://aclanthology.org/2026.findings-acl.829/), [Interlat](https://aclanthology.org/2026.acl-long.1248/), [ParaCook](https://aclanthology.org/2026.findings-acl.1378/), [TGPO](https://aclanthology.org/2026.findings-acl.1534/)) are accepted to **ACL 2026**. We welcome feedback and contributions to our open-source project [ReMe](https://github.com/agentscope-ai/ReMe) <img src="https://img.shields.io/github/stars/agentscope-ai/ReMe" alt="STAR" />, a memory management kit for AI agents!
+- *2026.11* &nbsp; We introduce [Ling-3.2-flash](https://x.com/AntLingAGI/status/2118428246664761379?s=20), a **560B** (25B active) native multimodal MoE model with 1M context (with *flash* now referring to the 560B tier, while the earlier 124B tier was renamed to *Air*).
+- *2026.11* &nbsp; [Plan-over-Graph](https://openreview.net/pdf?id=Py0XlWgxrO) is accepted to **EACL 2027**.
+- *2026.09* &nbsp; We open-source [Ling-3.0-flash-VL](https://huggingface.co/inclusionAI/Ling-3.0-flash-VL), a **124B** (5.5B active) multimodal MoE model.
+- *2026.08* &nbsp; One paper analyzing [the efficiency-safety trade-off](https://aclanthology.org/2026.emnlp-main.2176/) in LRMs is accepted to **EMNLP 2026**.
+- *2026.08* &nbsp; We open-source [Ling-3.0-Tiny](https://huggingface.co/inclusionAI/Ling-3.0-tiny), a lightweight MoE model (**7.9B** total / 1.3B active)  — glad to be a core contributor!
+- *2026.05* &nbsp; I join [Ant Ling](https://www.ant-ling.com/en/) as an Algorithm Engineer.
+- *2026.04* &nbsp; Four papers ([ReMe](https://aclanthology.org/2026.findings-acl.829/), [Interlat](https://aclanthology.org/2026.acl-long.1248/), [ParaCook](https://aclanthology.org/2026.findings-acl.1378/), [TGPO](https://aclanthology.org/2026.findings-acl.1534/)) are accepted to **ACL 2026**. We welcome feedback and contributions to our open-source project [ReMe](https://github.com/agentscope-ai/ReMe) <img src="https://img.shields.io/github/stars/agentscope-ai/ReMe" alt="STAR" />, a memory management kit for AI agents!
 
 <details class="old-news"><summary><span class="i18n-en"></span><span class="i18n-zh">Earlier stories</span></summary>
 <ul>
-  <li><em>2025.11</em>: &nbsp; My very first research work from my master’s studies, <a href="https://arxiv.org/abs/2310.00259">AutoHall</a>, has finally been accepted to <strong>TASLP</strong> after a long and challenging review process!</li>
-  <li><em>2025.05</em>: &nbsp; Two papers (<a href="https://aclanthology.org/2025.findings-acl.774/">PGPO</a>, <a href="https://aclanthology.org/2025.acl-long.1095/">LESA</a>) are accepted to <strong>ACL 2025</strong>.</li>
-  <li><em>2024.12</em>: &nbsp; <a href="https://arxiv.org/abs/2408.11491/">SCANS</a> is accepted to <strong>AAAI 2025</strong> as <strong>Oral</strong> presentation.</li>
-  <li><em>2024.09</em>: &nbsp; Two model compression papers (<a href="https://aclanthology.org/2024.findings-emnlp.144/">DirectShare</a>, <a href="https://aclanthology.org/2024.findings-emnlp.372/">LaCo</a>) are accepted to <strong>EMNLP 2024</strong>.</li>
+  <li><em>2025.11</em> &nbsp; My very first research work from my master’s studies, <a href="https://arxiv.org/abs/2310.00259">AutoHall</a>, has finally been accepted to <strong>TASLP</strong> after a long and challenging review process!</li>
+  <li><em>2025.05</em> &nbsp; Two papers (<a href="https://aclanthology.org/2025.findings-acl.774/">PGPO</a>, <a href="https://aclanthology.org/2025.acl-long.1095/">LESA</a>) are accepted to <strong>ACL 2025</strong>.</li>
+  <li><em>2024.12</em> &nbsp; <a href="https://arxiv.org/abs/2408.11491/">SCANS</a> is accepted to <strong>AAAI 2025</strong> as <strong>Oral</strong> presentation.</li>
+  <li><em>2024.09</em> &nbsp; Two model compression papers (<a href="https://aclanthology.org/2024.findings-emnlp.144/">DirectShare</a>, <a href="https://aclanthology.org/2024.findings-emnlp.372/">LaCo</a>) are accepted to <strong>EMNLP 2024</strong>.</li>
 </ul>
 
 </details>
