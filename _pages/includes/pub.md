@@ -1,4 +1,5 @@
 # 🔥 News
+{: .no-bullet}
 - *2026.11* &nbsp; We introduce [Ling-3.2-flash](https://x.com/AntLingAGI/status/2118428246664761379?s=20), a **560B** (25B active) native multimodal MoE model with 1M context (with *flash* now referring to the 560B tier, while the earlier 124B tier was renamed to *Air*).
 - *2026.11* &nbsp; [Plan-over-Graph](https://openreview.net/pdf?id=Py0XlWgxrO) is accepted to **EACL 2027**.
 - *2026.09* &nbsp; We open-source [Ling-3.0-flash-VL](https://huggingface.co/inclusionAI/Ling-3.0-flash-VL), a **124B** (5.5B active) multimodal MoE model.
