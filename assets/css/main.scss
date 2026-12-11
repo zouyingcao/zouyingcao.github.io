@@ -306,11 +306,49 @@ details.more > summary:hover {
   color: #2d6f9e; /* #3b6998; #224b8d; #4a6c87*/
 }
 
+/* 去掉 News / Honors 的黑圆点，改为“左日期标签 + 右正文悬垂对齐” */
+ul.no-bullet,
+details.old-news ul,
+details.more ul {
+  list-style: none;
+  padding-left: 0.9rem;
+  margin-top: 0.6rem;
+}
+
+ul.no-bullet li,
+details.old-news ul li,
+details.more ul li {
+  position: relative;
+  padding-left: 88px;    /* 给左侧日期标签留固定列宽，折行后第二行自动对齐正文 */
+  margin-bottom: 0.65rem; /* 每条之间留清晰间隔，不显得拥挤 */
+  line-height: 1.6;
+}
+
+/* 把每条开头的斜体日期 *2026.11* 变成清爽的浅灰蓝小标签 */
+ul.no-bullet li > em:first-child,
+details.old-news ul li > em:first-child,
+details.more ul li > em:first-child {
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 74px;           /* 足够容纳 2026.11 和 2020-2022 */
+  padding: 1px 0;
+  text-align: center;
+  font-style: normal;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #4e6e94;
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
 /* 拉开每个大板块之间的上方空白，让各部分边界更清晰 */
 .page__content h1 {
   margin-top: 2.4rem !important;   /* 觉得还不够可改 2.8rem，想更通透可改 3rem */
   border-bottom-color: #e5e9f0;    /* 把模板原有极淡的分割线略微加深一点点 */
 }
+
 /* 页面最顶部第一个大标题不额外加太大上边距 */
 .page__content h1:first-of-type {
   margin-top: 0.5rem;
