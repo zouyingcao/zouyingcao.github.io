@@ -100,7 +100,7 @@ A full publication list is available on my [Google Scholar](https://scholar.goog
     <div class="pub-title"><a href="https://arxiv.org/abs/2310.00259" target="_blank">AutoHall: Automated Factuality Hallucination Dataset Generation for Large Language Models</a></div>
     <div class="pub-authors"><strong>Zouying Cao</strong>, Yifei Yang, Hai Zhao.</div>
     <div class="pub-meta">
-      <span class="pub-venue">TASLP</span>
+      <span class="pub-venue">TASLP 2025</span>
       <a class="pub-btn" href="https://arxiv.org/pdf/2310.00259" target="_blank">PDF</a>
       <a class="pub-btn" href="https://github.com/zouyingcao/AutoHall" target="_blank">Code</a>
     </div>
