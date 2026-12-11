@@ -294,7 +294,7 @@ details.more > summary {
   cursor: pointer;
   font-size: 0.92rem;
   font-weight: 500;
-  color: #4e6e94; /* 柔和雾蓝灰 */
+  color: #5b84b1; /* 清透雾天蓝；柔和雾蓝灰：#4e6e94; 莫兰迪灰蓝：#6b8ba4 */
   user-select: none;
   transition: color 0.15s ease;
 }
@@ -303,5 +303,5 @@ details.more > summary {
 details.old-me > summary:hover,
 details.old-news > summary:hover,
 details.more > summary:hover {
-  color: #224b8d;
+  color: #3b6998; /* #224b8d; #4a6c87*/
 }
