@@ -130,12 +130,9 @@ h1:before, .anchor:before {
 .greedy-nav .visible-links a:before {
   background: #224b8d;
 }
-/* 左上角站名：深黑加粗 + 右侧一条极淡竖线，和右边菜单项自然隔开 */
 .greedy-nav .visible-links li:first-child a {
-  color: #1f2937;
+  color: #1f2937;  /* 左上角站名：深黑加粗 */
   font-weight: 700;
-  padding-right: 18px;
-  border-right: 1px solid #d8dee6;
 }
 
 /* 自定义侧边个人照片: Rounded Portrait Card */
