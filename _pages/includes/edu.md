@@ -70,7 +70,9 @@
 - Student Leadership &amp; Volunteering
 
 <div class="life-grid">
+  <a class="life-card" href="images/panel_sharing.jpg" target="_blank"><img src="images/panel_sharing.jpg" alt="Introducing Ling-3.0-Tiny" /><span>Panel Sharing</span></a>
   <a class="life-card" href="images/reward.jpg" target="_blank"><img src="images/reward.jpg" alt="SJTU Student Honors" /><span>SJTU Recognition</span></a>
+  <a class="life-card" href="images/conference_exchange.jpg" target="_blank"><img src="images/conference_exchange.jpg" alt="ACL Conference" /><span>Conference Exchange</span></a>
   <a class="life-card" href="images/scholarship.jpg" target="_blank"><img src="images/scholarship.jpg" alt="Scholarship Defense" /><span>Scholarship Defense</span></a>
   <a class="life-card" href="images/student_union.jpg" target="_blank"><img src="images/student_union.jpg" alt="Student Union" /><span>Student Union</span></a>
   <a class="life-card" href="images/welcome_volunteer.jpeg" target="_blank"><img src="images/welcome_volunteer.jpeg" alt="Orientation Volunteer" /><span>Orientation Volunteer</span></a>
