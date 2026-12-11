@@ -108,13 +108,39 @@ h1:before, .anchor:before {
     font-size: .8em;
 }
 
-/* Custom Sidebar Avatar: Rounded Portrait Card */
+/* 顶部导航栏美化（轻毛玻璃 + 主题蓝悬停）*/
+.masthead {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #eaeef4;
+}
+.greedy-nav {
+  background: transparent;
+}
+.greedy-nav a {
+  color: #475569;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+.greedy-nav a:hover {
+  color: #224b8d;
+}
+.greedy-nav .visible-links a:before {
+  background: #224b8d; /* 悬停时底部细线改成主题蓝 */
+}
+.greedy-nav .visible-links li:first-child a {
+  color: #1f2937;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* 自定义侧边个人照片: Rounded Portrait Card */
 .author__avatar img {
   padding: 0 !important;
   border: none !important;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
-
 @media (min-width: 925px) {
   .author__avatar img {
     width: 185px;           /* 去掉原模板 5px 边框后刚好占满侧栏宽度，约 185×247px */
@@ -124,7 +150,6 @@ h1:before, .anchor:before {
     margin-bottom: 14px; /* 头像和名字之间多留一点空白，想更宽改 14px，想更紧改 6px */
   }
 }
-
 @media (max-width: 924px) {
   .author__avatar img {
     width: 48px;
@@ -135,21 +160,18 @@ h1:before, .anchor:before {
   }
 }
 
-/* for Publications：淡蓝会议标签 + 白底细框轻量按钮 */
+/* Publications：淡蓝会议标签 + 白底细框轻量按钮 */
 .pub-list {
   margin: 0.8rem 0 1.4rem 0.9rem;
 }
-
 .pub-item {
   position: relative;
   padding-left: 16px;
   margin-bottom: 1.15rem;
 }
-
 .pub-item:last-child {
   margin-bottom: 0;
 }
-
 .pub-item::before {
   content: "";
   position: absolute;
@@ -160,37 +182,31 @@ h1:before, .anchor:before {
   border-radius: 50%;
   background: #64748b;
 }
-
 .pub-title {
   font-size: 0.96rem;
   font-weight: 600;
   line-height: 1.5;
   margin-bottom: 2px;
 }
-
 .pub-title a {
   color: #1f2937 !important; /* #224b8d */
   text-decoration: none !important;
 }
-
 .pub-title a:hover {
   color: #224b8d !important; /* #163668 */
   text-decoration: underline !important;
 }
-
 .pub-authors {
   font-size: 0.88rem;
   line-height: 1.5;
   color: #64748b;
 }
-
 .pub-authors strong {
   color: #1f2937;
   text-decoration: underline;
   text-underline-offset: 2px;
   text-decoration-color: #94a3b8; /* 柔和浅灰下划线；想跟字体同色删掉这行即可 */
 }
-
 .pub-meta {
   display: flex;
   align-items: center;
@@ -198,7 +214,6 @@ h1:before, .anchor:before {
   gap: 6px;
   margin-top: 6px;
 }
-
 .pub-venue {
   display: inline-block;
   padding: 1px 8px;
@@ -208,12 +223,10 @@ h1:before, .anchor:before {
   background: #eef3fa;
   border-radius: 4px;
 }
-
 .pub-venue--oral {
   color: #9a5b13;
   background: #fdf3e3;
 }
-
 .pub-btn {
   display: inline-block;
   padding: 1px 8px;
@@ -227,7 +240,6 @@ h1:before, .anchor:before {
   line-height: 1.5;
   transition: all 0.15s ease;
 }
-
 .pub-btn:hover {
   color: #224b8d !important;
   background: #f4f7fb;
@@ -414,7 +426,6 @@ details.more ul {
   padding-left: 0.9rem;
   margin-top: 0.6rem;
 }
-
 ul.no-bullet li,
 details.old-news ul li,
 details.more ul li {
