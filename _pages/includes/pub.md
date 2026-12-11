@@ -57,15 +57,6 @@ A full publication list is available on my [Google Scholar](https://scholar.goog
     </div>
   </div>
   <div class="pub-item">
-    <div class="pub-title"><a href="https://arxiv.org/abs/2410.18517" target="_blank">KVSharer: Efficient Inference via Layer-Wise Dissimilar KV Cache Sharing</a></div>
-    <div class="pub-authors">Yifei Yang, <strong>Zouying Cao</strong>, Qiguang Chen, Libo Qin, Dongjie Yang, Hai Zhao, Zhi Chen.</div>
-    <div class="pub-meta">
-      <span class="pub-venue">Preprint 2024</span>
-      <a class="pub-btn" href="https://arxiv.org/pdf/2410.18517" target="_blank">PDF</a>
-      <a class="pub-btn" href="https://github.com/yangyifei729/KVSharer" target="_blank">Code</a>
-    </div>
-  </div>
-  <div class="pub-item">
     <div class="pub-title"><a href="https://arxiv.org/abs/2408.11491" target="_blank">SCANS: Mitigating the Exaggerated Safety for LLMs via Safety-Conscious Activation Steering</a></div>
     <div class="pub-authors"><strong>Zouying Cao</strong>, Yifei Yang, Hai Zhao.</div>
     <div class="pub-meta">
@@ -107,8 +98,16 @@ A full publication list is available on my [Google Scholar](https://scholar.goog
   </div>
 </div>
 
-
   <!-- <div class="pub-item">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2410.18517" target="_blank">KVSharer: Efficient Inference via Layer-Wise Dissimilar KV Cache Sharing</a></div>
+    <div class="pub-authors">Yifei Yang, <strong>Zouying Cao</strong>, Qiguang Chen, Libo Qin, Dongjie Yang, Hai Zhao, Zhi Chen.</div>
+    <div class="pub-meta">
+      <span class="pub-venue">Preprint 2024</span>
+      <a class="pub-btn" href="https://arxiv.org/pdf/2410.18517" target="_blank">PDF</a>
+      <a class="pub-btn" href="https://github.com/yangyifei729/KVSharer" target="_blank">Code</a>
+    </div>
+  </div>
+  <div class="pub-item">
     <div class="pub-title"><a href="https://arxiv.org/abs/2502.14563" target="_blank">Plan-over-Graph: Towards Parallelable LLM Agent Schedule</a></div>
     <div class="pub-authors">Shiqi Zhang*, Xinbei Ma*, <strong>Zouying Cao</strong>, Zhuosheng Zhang, Hai Zhao.</div>
     <div class="pub-meta">
