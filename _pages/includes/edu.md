@@ -72,25 +72,25 @@
   <summary>some pictures</summary>
   <div class="life-body">
     <div class="life-grid">
-      <a class="life-card" href="images/life_talk.jpg" target="_blank">
-        <img src="images/scholarship.jpg" alt="Scholarship Defense" />
-        <span>Scholarship Defense</span>
-      </a>
       <a class="life-card" href="images/life_sjtu.jpg" target="_blank">
         <img src="images/reward.jpg" alt="SJTU Student Honors" />
         <span>SJTU Recognition</span>
       </a>
+      <a class="life-card" href="images/life_talk.jpg" target="_blank">
+        <img src="images/scholarship.jpg" alt="Scholarship Defense" />
+        <span>Scholarship Defense</span>
+      </a>
+      <a class="life-card" href="images/life_union.jpg" target="_blank">
+        <img src="images/student_union.jpg" alt="Student Union" />
+        <span>Student Union</span>
+      </a>
       <a class="life-card" href="images/life_volunteer.jpg" target="_blank">
-        <img src="images/welcome_volunteer.jpg" alt="Orientation Volunteer" />
+        <img src="images/welcome_volunteer.jpeg" alt="Orientation Volunteer" />
         <span>Orientation Volunteer</span>
       </a>
       <a class="life-card" href="images/life_gala.jpg" target="_blank">
         <img src="images/welcome_party.jpeg" alt="Campus Gala" />
         <span>Campus Gala</span>
-      </a>
-      <a class="life-card" href="images/life_union.jpg" target="_blank">
-        <img src="images/student_union.jpeg" alt="Student Union" />
-        <span>Student Union</span>
       </a>
     </div>
   </div>
