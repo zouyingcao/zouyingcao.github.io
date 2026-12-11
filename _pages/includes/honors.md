@@ -2,11 +2,11 @@
 
 Below, I list some Honors and Awards that inspire me deeply.
 
-- *2025-11* &nbsp;&nbsp; Yang Yuanqing Education Fund Scholarship (top 0.3%)
-- *2024-11* &nbsp;&nbsp; Huatai Securities Technology Scholarship (top 0.5%)
-- *2023-06* &nbsp;&nbsp; Outstanding Graduates of Southeast University
-- *2021-12* &nbsp;&nbsp; National Scholarship
-- *2020-12* &nbsp;&nbsp; President Scholarship (top 0.9%) in SEU
+- *2025.11* &nbsp;&nbsp; Yang Yuanqing Education Fund Scholarship (top 0.3%)
+- *2024.11* &nbsp;&nbsp; Huatai Securities Technology Scholarship (top 0.5%)
+- *2023.06* &nbsp;&nbsp; Outstanding Graduates of Southeast University
+- *2021.12* &nbsp;&nbsp; National Scholarship
+- *2020.12* &nbsp;&nbsp; President Scholarship (top 0.9%) in SEU
 
 <details class="more"><summary><span class="i18n-en"></span><span class="i18n-zh">More</span></summary>
 <ul>
