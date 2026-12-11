@@ -1,5 +1,6 @@
 # 🏆 Honors and Awards
 
+{: .no-bullet}
 Below, I list some Honors and Awards that inspire me deeply.
 
 - *2025.11* &nbsp;&nbsp; Yang Yuanqing Education Fund Scholarship (top 0.3%)
