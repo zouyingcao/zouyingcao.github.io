@@ -161,7 +161,7 @@ h1:before, .anchor:before {
 }
 /* 缩小侧边栏邮箱字号并轻微收紧字距，保持单行对齐头像宽度 */
 .author__urls a[href^="mailto:"] {
-  font-size: 0.82rem;       /* 觉得太小可改 0.90rem，想再短一点改 0.75rem */
+  font-size: 0.85rem;       /* 觉得太小可改 0.90rem，想再短一点改 0.80rem */
   letter-spacing: -0.02em;  /* 略微收紧字母间距，视觉更紧凑 */
   white-space: nowrap;
 }
