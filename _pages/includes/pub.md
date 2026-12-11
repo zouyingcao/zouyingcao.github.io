@@ -25,7 +25,14 @@ A full publication list is available on my [google scholar](https://scholar.goog
 <div class='paper-box-text' markdown="1">
 - [Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution](https://arxiv.org/abs/2512.10696) \\
   **Zouying Cao**, Jiaji Deng, Li Yu, Weikang Zhou, Zhaoyang Liu, Bolin Ding, Hai Zhao.\\
-  **[ACL-Findings, 2026]** | <a href="https://arxiv.org/pdf/2512.10696" target="_black"><img src='https://img.shields.io/badge/PDF-181717?style=flat&logo=arXiv&logoColor=red' alt='PDF'></a>  <a href="https://github.com/agentscope-ai/ReMe" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="Code" /></a>  <a href="https://github.com/agentscope-ai/ReMe/tree/main/docs/library/paper_data/task" target="_blank"><img src='https://img.shields.io/badge/ReMe.library-181717?logo=liquibase&logoColor=white' alt='Data'></a>  <a href="https://github.com/agentscope-ai/ReMe" target="_blank"><img src="https://img.shields.io/badge/Website-181717?style=flat&logo=gitbook&logoColor=white" alt="Website" /></a> 
+  **[ACL-Findings, 2026]** | <a href="https://arxiv.org/pdf/2512.10696" target="_blank"><img src='https://img.shields.io/badge/PDF-181717?style=flat&logo=arXiv&logoColor=red' alt='PDF'></a>  <a href="https://github.com/agentscope-ai/ReMe" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="Code" /></a>  <a href="https://github.com/agentscope-ai/ReMe/tree/main/docs/library/paper_data/task" target="_blank"><img src='https://img.shields.io/badge/ReMe.library-181717?logo=liquibase&logoColor=white' alt='Data'></a>  <a href="https://github.com/agentscope-ai/ReMe" target="_blank"><img src="https://img.shields.io/badge/Website-181717?style=flat&logo=gitbook&logoColor=white" alt="Website" /></a> 
+  <div class="pub-meta">
+    <span class="pub-venue">ACL-Findings 2026</span>
+    <a class="pub-btn" href="https://arxiv.org/pdf/2512.10696" target="_blank">PDF</a>
+    <a class="pub-btn" href="https://github.com/agentscope-ai/ReMe" target="_blank">Code</a>
+    <a class="pub-btn" href="https://github.com/agentscope-ai/ReMe/tree/main/docs/library/paper_data/task" target="_blank">Data</a>
+    <a class="pub-btn" href="https://github.com/agentscope-ai/ReMe" target="_blank">Website</a>
+  </div>
 </div>
 
 <div class='paper-box-text' markdown="1">
