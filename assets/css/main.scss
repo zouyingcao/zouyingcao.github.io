@@ -169,12 +169,12 @@ h1:before, .anchor:before {
 }
 
 .pub-title a {
-  color: #224b8d !important;
+  color: #1f2937 !important; /* #224b8d */
   text-decoration: none !important;
 }
 
 .pub-title a:hover {
-  color: #163668 !important;
+  color: #224b8d !important; /* #163668 */
   text-decoration: underline !important;
 }
 
@@ -186,6 +186,9 @@ h1:before, .anchor:before {
 
 .pub-authors strong {
   color: #1f2937;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-color: #94a3b8; /* 柔和浅灰下划线；想跟字体同色删掉这行即可 */
 }
 
 .pub-meta {
