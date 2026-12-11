@@ -152,6 +152,10 @@ h1:before, .anchor:before {
   background: #eef3fa; /* 呼应 News 日期标签和全站主题蓝 */
   border-radius: 4px;
 }
+.pub-venue--oral {
+  color: #9a5b13;      /* Oral 专属克制暖金色高亮 */
+  background: #fdf3e3;
+}
 .pub-btn {
   display: inline-block;
   padding: 1px 8px;
