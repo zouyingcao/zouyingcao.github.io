@@ -20,7 +20,6 @@
         <img class="exp-logo" src="images/tongyi.png" alt="Tongyi Laboratory" />
         <span>Tongyi Laboratory</span>
       </span>
-      <span>(now part of Token Foundry)</span>
     </div>
     <div class="exp-role">Summer Intern · LLM Agent, Memory, RL</div>
     <p class="exp-desc">
@@ -34,6 +33,7 @@
         <img class="exp-logo" src="images/alibaba.png" alt="Alibaba" />
         <span>Future Living Lab of Alibaba</span>
       </span>
+      <span>(now part of Token Foundry)</span>
     </div>
     <div class="exp-role">Research Intern · LLM Agent Planning</div>
     <p class="exp-desc">
